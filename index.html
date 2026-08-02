@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanatan Sahoo | Python Backend Developer</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description"
+        content="Sanatan Sahoo - Python Backend Developer specialising in FastAPI, Django, web scraping, and ERPNext integrations.">
+    <meta name="keywords" content="Python Developer, Backend Developer, FastAPI, Django, Surat, Web Scraping">
+    <meta property="og:title" content="Sanatan Sahoo | Python Backend Developer">
+    <meta property="og:description"
+        content="3 years experience building backend systems with FastAPI, Django, Playwright, PostgreSQL.">
+    <meta property="og:type" content="website">
+
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <h1>Sanatan Sahoo</h1>
+        <p class="tagline">Python Backend Developer</p>
+        <div class="contact">
+            <span><i class="fa-solid fa-location-dot"></i> Surat, Gujarat</span>
+            <span class="sep">|</span>
+            <span><i class="fa-solid fa-envelope"></i> <a
+                    href="mailto:sahoosanatan2356@gmail.com">sahoosanatan2356@gmail.com</a></span>
+            <span class="sep">|</span>
+            <span><i class="fa-solid fa-phone"></i> 9558416801</span>
+            <span class="sep">|</span>
+            <span><i class="fa-brands fa-linkedin"></i> <a href="https://linkedin.com/in/sanatan-sahoo-31374a267"
+                    target="_blank">LinkedIn</a></span>
+            <span class="sep">|</span>
+            <span><i class="fa-brands fa-github"></i> <a href="https://github.com/Sanatan2356/"
+                    target="_blank">GitHub</a></span>
+        </div>
+        <a href="Sanatan_Sahoo_Resume.pdf" download class="btn">
+            <i class="fa-solid fa-download"></i> Download Resume
+        </a>
+    </header>
+
+    <section id="about">
+        <h2>Profile</h2>
+        <p>Backend Developer specialising in turning complex business requirements into reliable Python systems — from
+            fintech compliance platforms and Shopify integrations to ERPNext modules and automated data pipelines. 3
+            years of production experience with FastAPI, Django, Flask.</p>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+
+        <div class="project">
+            <h3>Resume Parser & JSON Extractor</h3>
+            <p class="project-desc">
+                Built a resume parsing pipeline that ingests raw resumes (PDF/DOCX), extracts structured
+                candidate data — name, contact, skills, work experience, education — and returns clean
+                JSON output for downstream ATS or ranking systems.
+            </p>
+            <ul class="project-highlights">
+                <li>Parses unstructured resume text into normalised sections using regex + NLP-based extraction</li>
+                <li>Outputs structured JSON ready for API consumption or database storage</li>
+                <li>Handles multiple formats and inconsistent resume layouts</li>
+            </ul>
+            <div class="tech-stack">
+                <span>Python</span><span>PDF Parsing</span><span>Regex</span><span>JSON</span>
+            </div>
+            <a href="https://github.com/Sanatan2356/resume-parsing" target="_blank" class="project-link">
+                <i class="fa-brands fa-github"></i> View Code
+            </a>
+        </div>
+
+        <div class="project">
+            <h3>Multi-Site Job Scraper (500+ Company Portals)</h3>
+            <p class="project-desc">
+                Developed a large-scale web scraping system to collect job listings from 500+ company
+                career pages and job boards, handling varied page structures, anti-bot protections, and
+                pagination at scale.
+            </p>
+            <ul class="project-highlights">
+                <li>Scraped structured job data across 500+ distinct company career sites</li>
+                <li>Built with rotating sessions, retry logic, and error handling for reliability at scale</li>
+                <li>Normalised inconsistent data into a unified schema for storage and analysis</li>
+            </ul>
+            <div class="tech-stack">
+                <span>Python</span><span>Selenium</span><span>Playwright</span><span>BeautifulSoup</span>
+            </div>
+            <a href="https://github.com/Sanatan2356/Multi-Site-Job-Scraper" target="_blank" class="project-link">
+                <i class="fa-brands fa-github"></i> View Code
+            </a>
+        </div>
+    </section>
+
+    <section id="experience">
+        <h2>Work Experience</h2>
+
+        <div class="job">
+            <h3>Python Backend Developer — TDP (The Diamond Port)</h3>
+            <p class="duration">05/2025 – Present</p>
+            <ul>
+                <li>Built a headless browser scraper to detect, extract, and sequence 360° rotating image frames from
+                    supplier portals, auto-mapped to SKU records via a custom asset-linking layer.</li>
+                <li>Designed a multi-source price aggregation engine using scheduled scrapers across 5+ competitor
+                    platforms with deduplication, normalisation, and delta-detection.</li>
+                <li>Redesigned catalogue sync pipeline using Django batch operations with delta-only incremental diffing
+                    — cutting update time by ~60% and memory overhead by ~40%.</li>
+                <li>Introduced a GraphQL layer for internal inventory queries after auditing REST endpoints — improved
+                    backend performance by 35–40%.</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <h3>Python Backend Developer — SolTech</h3>
+            <p class="duration">10/2024 – 04/2025</p>
+            <ul>
+                <li>Built Playwright + Selenium pipelines pushing 1,000+ structured records/day into ERPNext at 99%+
+                    field accuracy.</li>
+                <li>Developed 6+ ERPNext modules via Frappe, cutting processing bottlenecks by ~45%.</li>
+                <li>Redesigned 10+ REST endpoints — improved response time by ~30%, reduced errors to under 0.8%.</li>
+                <li>Architected automated sync workflows with &lt;15-minute data freshness guarantees.</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <h3>Python Backend Developer — Anv-Tech</h3>
+            <p class="duration">06/2023 – 06/2024</p>
+            <ul>
+                <li>Architected 3 fintech backends (Connect, AP Backoffice, CTCL Manager) in FastAPI/Django covering
+                    e-Mandate, eSign, brokerage analytics, and compliance workflows for 10,000+ demat clients.</li>
+                <li>Automated KYC/revenue sync, Re-KYC, and CTCL compliance pipelines — cut reporting lag from hours to
+                    &lt;5 min, processing time by ~65%.</li>
+                <li>Built real-time internal tools (RMS Dashboard + LMS) with WebSocket stock feeds and live chat.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+            <div><strong>Languages:</strong> Python, SQL</div>
+            <div><strong>Backend:</strong> REST API, GraphQL, JWT/OAuth2, WebSockets</div>
+            <div><strong>Frameworks:</strong> FastAPI, Django, Flask, Frappe</div>
+            <div><strong>DevOps & Tools:</strong> Docker, Git, GitHub Actions, Postman</div>
+            <div><strong>Databases:</strong> PostgreSQL, MySQL, MSSQL, MongoDB</div>
+            <div><strong>Libraries:</strong> Pandas, NumPy, SQLAlchemy, Pydantic</div>
+            <div><strong>Scraping:</strong> Playwright, Selenium, BeautifulSoup, Requests</div>
+        </div>
+    </section>
+
+    <section id="education">
+        <h2>Education</h2>
+        <p><strong>Bachelor of Computer Science</strong> — 7.2 CGPA</p>
+        <p>Shree Ramkrishna Institute of Computer Education and Applied Sciences | 06/2020 – 06/2023</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Sanatan Sahoo</p>
+    </footer>
+</body>
+
+</html>

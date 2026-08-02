@@ -1,0 +1,196 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    max-width: 850px;
+    margin: auto;
+    padding: 30px 20px;
+    line-height: 1.6;
+    color: #222;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+header h1 {
+    font-size: 2.2em;
+    color: #1a1a1a;
+}
+
+.tagline {
+    font-size: 1.1em;
+    color: #555;
+    margin: 5px 0 15px;
+}
+
+.contact {
+    font-size: 0.9em;
+    color: #444;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.contact i {
+    color: #0066cc;
+    margin-right: 4px;
+}
+
+.contact a {
+    color: #0066cc;
+    text-decoration: none;
+}
+
+.contact a:hover {
+    text-decoration: underline;
+}
+
+.contact .sep {
+    color: #999;
+}
+
+.btn {
+    display: inline-block;
+    background: #0066cc;
+    color: #fff;
+    text-decoration: none;
+    padding: 8px 18px;
+    border-radius: 5px;
+    font-size: 0.9em;
+    transition: background 0.2s;
+}
+
+.btn:hover {
+    background: #004999;
+}
+
+section {
+    margin-bottom: 35px;
+}
+
+h2 {
+    border-bottom: 2px solid #333;
+    padding-bottom: 6px;
+    margin-bottom: 15px;
+    font-size: 1.4em;
+}
+
+/* Projects */
+.project {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 18px;
+    margin-bottom: 20px;
+    background: #fafafa;
+}
+
+.project h3 {
+    color: #111;
+    margin-bottom: 6px;
+}
+
+.project-desc {
+    font-size: 0.95em;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.project-highlights {
+    padding-left: 20px;
+    margin-bottom: 10px;
+}
+
+.project-highlights li {
+    font-size: 0.9em;
+    margin-bottom: 4px;
+}
+
+.tech-stack {
+    margin-bottom: 10px;
+}
+
+.tech-stack span {
+    display: inline-block;
+    background: #e0edff;
+    color: #0055aa;
+    font-size: 0.8em;
+    padding: 3px 10px;
+    border-radius: 12px;
+    margin-right: 6px;
+    margin-bottom: 6px;
+}
+
+.project-link {
+    color: #0066cc;
+    text-decoration: none;
+    font-size: 0.9em;
+    font-weight: 500;
+}
+
+.project-link:hover {
+    text-decoration: underline;
+}
+
+/* Experience */
+.job {
+    margin-bottom: 25px;
+}
+
+.job h3 {
+    font-size: 1.1em;
+    color: #111;
+}
+
+.duration {
+    font-size: 0.85em;
+    color: #666;
+    margin-bottom: 8px;
+    font-style: italic;
+}
+
+.job ul {
+    padding-left: 20px;
+}
+
+.job li {
+    margin-bottom: 6px;
+    font-size: 0.95em;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    font-size: 0.95em;
+}
+
+footer {
+    text-align: center;
+    margin-top: 50px;
+    font-size: 0.85em;
+    color: #888;
+}
+
+@media (max-width: 600px) {
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .contact .sep {
+        display: none;
+    }
+}
