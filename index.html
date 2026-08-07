@@ -692,6 +692,576 @@
             gap: 20px;
         }
 
+        /* ===== FLAGSHIP PROJECTS ===== */
+        .projects {
+            padding: 70px 40px;
+            max-width: 1050px;
+            margin: auto;
+        }
+
+        .project-card {
+            border: 1px solid #e8e8e8;
+            border-radius: 14px;
+            overflow: hidden;
+            margin-bottom: 40px;
+            background: #fff;
+            box-shadow: 0 2px 14px rgba(0, 0, 0, 0.04);
+        }
+
+        .project-head {
+            display: flex;
+            gap: 18px;
+            align-items: flex-start;
+            padding: 26px 26px 18px;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .project-head-icon {
+            width: 54px;
+            height: 54px;
+            flex: 0 0 54px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.4em;
+            color: #fff;
+        }
+
+        .icon-video {
+            background: linear-gradient(135deg, #e67e22, #c0392b);
+        }
+
+        .icon-data {
+            background: linear-gradient(135deg, #2980b9, #16a085);
+        }
+
+        .project-head h3 {
+            font-size: 1.25em;
+            margin: 8px 0 4px;
+        }
+
+        .project-tagline {
+            color: #777;
+            font-size: 0.88em;
+        }
+
+        .metric-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            padding: 18px 26px;
+            background: #fafafa;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .metric {
+            flex: 1;
+            min-width: 120px;
+            text-align: center;
+            padding: 8px 6px;
+            border-radius: 8px;
+            background: #fff;
+            border: 1px solid #eee;
+        }
+
+        .metric .num {
+            font-size: 1.5em;
+            font-weight: 800;
+            color: #27ae60;
+        }
+
+        .metric .lbl {
+            font-size: 0.72em;
+            color: #888;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* TABS */
+        .tabs {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4px;
+            padding: 14px 20px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .tab-btn {
+            background: none;
+            border: none;
+            border-bottom: 2px solid transparent;
+            padding: 9px 14px;
+            font: inherit;
+            font-size: 0.85em;
+            color: #777;
+            cursor: pointer;
+            border-radius: 6px 6px 0 0;
+        }
+
+        .tab-btn:hover {
+            color: #27ae60;
+            background: #f6fbf7;
+        }
+
+        .tab-btn.active {
+            color: #27ae60;
+            border-bottom-color: #27ae60;
+            font-weight: 700;
+        }
+
+        .tab-panel {
+            display: none;
+            padding: 26px;
+        }
+
+        .tab-panel.active {
+            display: block;
+            animation: panelIn 0.35s ease;
+        }
+
+        @keyframes panelIn {
+            from {
+                opacity: 0;
+                transform: translateY(8px);
+            }
+
+            to {
+                opacity: 1;
+                transform: none;
+            }
+        }
+
+        .panel-lead {
+            font-size: 0.92em;
+            color: #555;
+            margin-bottom: 18px;
+        }
+
+        .feature-list {
+            list-style: none;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+        }
+
+        .feature-list li {
+            font-size: 0.86em;
+            color: #555;
+            background: #f7f7f7;
+            border-left: 3px solid #27ae60;
+            border-radius: 0 8px 8px 0;
+            padding: 12px 14px;
+        }
+
+        .projects code {
+            font-size: 0.92em;
+            background: #eceff1;
+            color: #37474f;
+            padding: 1px 5px;
+            border-radius: 3px;
+        }
+
+        .feature-list li strong {
+            display: block;
+            color: #222;
+            margin-bottom: 3px;
+            font-size: 1.02em;
+        }
+
+        /* HOST CHIPS + FILTER */
+        .filter-bar {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            margin-bottom: 14px;
+            flex-wrap: wrap;
+        }
+
+        .filter-bar input {
+            flex: 1;
+            min-width: 200px;
+            padding: 9px 12px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font: inherit;
+            font-size: 0.85em;
+        }
+
+        .filter-bar input:focus {
+            outline: none;
+            border-color: #27ae60;
+        }
+
+        .filter-count {
+            font-size: 0.8em;
+            color: #888;
+            white-space: nowrap;
+        }
+
+        .host-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 7px;
+        }
+
+        .host-chip {
+            font-family: monospace;
+            font-size: 0.76em;
+            padding: 6px 11px;
+            border-radius: 14px;
+            border: 1px solid #e0e0e0;
+            background: #fafafa;
+            color: #555;
+            cursor: pointer;
+            transition: all 0.18s ease;
+        }
+
+        .host-chip:hover {
+            border-color: #27ae60;
+            color: #27ae60;
+            transform: translateY(-2px);
+        }
+
+        .host-chip.hidden {
+            display: none;
+        }
+
+        .host-chip .mode {
+            display: inline-block;
+            margin-left: 6px;
+            font-size: 0.85em;
+            opacity: 0.65;
+        }
+
+        /* RESOLVER PLAYGROUND */
+        .playground {
+            background: var(--bg-dark);
+            border-radius: 12px;
+            padding: 20px;
+        }
+
+        .playground label {
+            display: block;
+            font-size: 0.78em;
+            color: #8b949e;
+            margin-bottom: 6px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .pg-input-row {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .pg-input-row input {
+            flex: 1;
+            min-width: 220px;
+            background: #101010;
+            border: 1px solid #333;
+            color: #d0d0d0;
+            border-radius: 8px;
+            padding: 10px 12px;
+            font-family: monospace;
+            font-size: 0.8em;
+        }
+
+        .pg-input-row input:focus {
+            outline: none;
+            border-color: #4CAF50;
+        }
+
+        .pg-btn {
+            background: #4CAF50;
+            color: #0e0e0e;
+            border: none;
+            border-radius: 8px;
+            padding: 10px 20px;
+            font: inherit;
+            font-weight: 700;
+            font-size: 0.85em;
+            cursor: pointer;
+        }
+
+        .pg-btn:hover {
+            background: #3d9c40;
+        }
+
+        .pg-samples {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin: 12px 0 4px;
+        }
+
+        .pg-samples button {
+            background: #171717;
+            border: 1px solid #333;
+            color: #8b949e;
+            font-family: monospace;
+            font-size: 0.72em;
+            padding: 5px 10px;
+            border-radius: 12px;
+            cursor: pointer;
+        }
+
+        .pg-samples button:hover {
+            border-color: #4CAF50;
+            color: #4CAF50;
+        }
+
+        .pg-out {
+            margin-top: 16px;
+            font-family: monospace;
+            font-size: 0.78em;
+            display: none;
+        }
+
+        .pg-step {
+            display: flex;
+            gap: 10px;
+            padding: 9px 0;
+            border-bottom: 1px dashed #2a2a2a;
+            opacity: 0;
+            animation: stepIn 0.35s ease forwards;
+        }
+
+        .pg-step:last-child {
+            border-bottom: none;
+        }
+
+        @keyframes stepIn {
+            from {
+                opacity: 0;
+                transform: translateX(-8px);
+            }
+
+            to {
+                opacity: 1;
+                transform: none;
+            }
+        }
+
+        .pg-step .k {
+            color: #6e7681;
+            flex: 0 0 118px;
+        }
+
+        .pg-step .v {
+            color: #d0d0d0;
+            word-break: break-all;
+            flex: 1;
+        }
+
+        .pg-step .v.ok {
+            color: #4CAF50;
+        }
+
+        .pg-step .v.warn {
+            color: #e67e22;
+        }
+
+        /* REGION SWITCHER */
+        .region-switch {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-bottom: 18px;
+        }
+
+        .region-btn {
+            background: #fff;
+            border: 1px solid #ddd;
+            border-radius: 20px;
+            padding: 7px 16px;
+            font: inherit;
+            font-size: 0.82em;
+            color: #666;
+            cursor: pointer;
+        }
+
+        .region-btn:hover {
+            border-color: #2980b9;
+            color: #2980b9;
+        }
+
+        .region-btn.active {
+            background: #2980b9;
+            border-color: #2980b9;
+            color: #fff;
+            font-weight: 700;
+        }
+
+        .region-panel {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 20px;
+        }
+
+        .region-meta {
+            display: flex;
+            gap: 26px;
+            flex-wrap: wrap;
+            margin-bottom: 16px;
+            font-size: 0.85em;
+        }
+
+        .region-meta div span {
+            display: block;
+            font-size: 0.8em;
+            color: #999;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .region-meta div b {
+            color: #222;
+        }
+
+        .vendor-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 16px;
+        }
+
+        .vendor-pill {
+            font-size: 0.78em;
+            padding: 6px 12px;
+            border-radius: 6px;
+            background: #fff;
+            border: 1px solid #e0e0e0;
+            color: #555;
+        }
+
+        .vendor-pill.baseline {
+            border-color: #2980b9;
+            color: #2980b9;
+            font-weight: 700;
+        }
+
+        .table-list {
+            font-family: monospace;
+            font-size: 0.75em;
+            color: #666;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+
+        .table-list span {
+            background: #eef2f5;
+            padding: 4px 9px;
+            border-radius: 4px;
+        }
+
+        /* PIPELINE STEPPER */
+        .stepper {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-bottom: 16px;
+        }
+
+        .step-btn {
+            flex: 1;
+            min-width: 130px;
+            background: #f7f7f7;
+            border: 1px solid #e8e8e8;
+            border-radius: 8px;
+            padding: 12px 10px;
+            font: inherit;
+            font-size: 0.8em;
+            color: #666;
+            cursor: pointer;
+            text-align: left;
+        }
+
+        .step-btn b {
+            display: block;
+            color: #999;
+            font-size: 0.85em;
+            margin-bottom: 3px;
+        }
+
+        .step-btn:hover {
+            border-color: #27ae60;
+        }
+
+        .step-btn.active {
+            background: #27ae60;
+            border-color: #27ae60;
+            color: #fff;
+        }
+
+        .step-btn.active b {
+            color: rgba(255, 255, 255, 0.75);
+        }
+
+        .step-detail {
+            background: #f8f9fa;
+            border-left: 3px solid #27ae60;
+            border-radius: 0 8px 8px 0;
+            padding: 16px 18px;
+            font-size: 0.87em;
+            color: #555;
+            min-height: 70px;
+        }
+
+        .step-detail code {
+            background: #eceff1;
+            padding: 1px 5px;
+            border-radius: 3px;
+            font-size: 0.92em;
+        }
+
+        .stack-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+            gap: 14px;
+        }
+
+        .stack-box {
+            background: #f7f7f7;
+            border-radius: 10px;
+            padding: 14px 16px;
+        }
+
+        .stack-box h5 {
+            font-size: 0.76em;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: #888;
+            margin-bottom: 9px;
+        }
+
+        .stack-box .skill-tags span {
+            background: #fff;
+        }
+
+        @media (max-width: 700px) {
+            .feature-list {
+                grid-template-columns: 1fr;
+            }
+
+            .projects,
+            .tab-panel {
+                padding-left: 18px;
+                padding-right: 18px;
+            }
+
+            .pg-step {
+                flex-direction: column;
+                gap: 2px;
+            }
+
+            .pg-step .k {
+                flex-basis: auto;
+            }
+        }
+
         /* FORM STATUS */
         .form-status {
             font-size: 0.85em;
@@ -709,6 +1279,7 @@
         <ul class="nav-links">
             <li><a href="#skills">Skills</a></li>
             <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Systems</a></li>
             <li><a href="#highlights">Highlights</a></li>
             <li><a href="#work">Recent Work</a></li>
             <li><a href="#contact">Contact</a></li>
@@ -716,7 +1287,7 @@
         <div class="nav-icons">
             <a href="https://linkedin.com/in/sanatan-sahoo-31374a267" target="_blank"><i
                     class="fa-brands fa-linkedin"></i></a>
-            <a href="https://github.com/yourusername" target="_blank"><i class="fa-brands fa-github"></i></a>
+            <a href="https://github.com/Sanatan2356" target="_blank"><i class="fa-brands fa-github"></i></a>
             <button class="theme-toggle" id="themeToggle"><i class="fa-solid fa-moon"></i> Dark</button>
         </div>
     </nav>
@@ -742,6 +1313,14 @@
         <div class="stat-item">
             <div class="num">500+</div>
             <div class="lbl">Sites Scraped</div>
+        </div>
+        <div class="stat-item">
+            <div class="num">19</div>
+            <div class="lbl">Video Host Resolvers</div>
+        </div>
+        <div class="stat-item">
+            <div class="num">4</div>
+            <div class="lbl">Markets Monitored</div>
         </div>
     </div>
 
@@ -848,6 +1427,433 @@
             </div>
             <div class="case-visual case-visual-3"><i class="fa-solid fa-shield-halved"></i></div>
         </div>
+    </section>
+
+    <section id="projects" class="projects fade-in">
+        <h2>Flagship Systems</h2>
+        <p class="section-sub">Two production pipelines I own end-to-end at TDP. Click through the tabs — the
+            resolver playground and region switcher are live.</p>
+
+        <!-- ============ PROJECT 1: 360 VIDEO SCRAPER ============ -->
+        <article class="project-card" id="proj-video">
+            <div class="project-head">
+                <div class="project-head-icon icon-video"><i class="fa-solid fa-cube"></i></div>
+                <div>
+                    <span class="tag tag-orange">Production · TDP</span>
+                    <h3>360° Diamond Video &amp; Frame Scraper</h3>
+                    <p class="project-tagline">Every diamond supplier hosts its 360° spin on a different viewer.
+                        This pipeline resolves all of them into one self-hosted format, keyed by certificate number.
+                    </p>
+                </div>
+            </div>
+
+            <div class="metric-row">
+                <div class="metric">
+                    <div class="num" data-count="19">19</div>
+                    <div class="lbl">Host Resolvers</div>
+                </div>
+                <div class="metric">
+                    <div class="num" data-count="5">5</div>
+                    <div class="lbl">Media Formats</div>
+                </div>
+                <div class="metric">
+                    <div class="num">AES-256</div>
+                    <div class="lbl">CBC Frame Decrypt</div>
+                </div>
+                <div class="metric">
+                    <div class="num">Hourly</div>
+                    <div class="lbl">Ingest Cadence</div>
+                </div>
+            </div>
+
+            <div class="tabs" role="tablist">
+                <button class="tab-btn active" data-panel="v-overview">Overview</button>
+                <button class="tab-btn" data-panel="v-arch">Architecture</button>
+                <button class="tab-btn" data-panel="v-hosts">Host Resolvers</button>
+                <button class="tab-btn" data-panel="v-play">Resolver Playground</button>
+                <button class="tab-btn" data-panel="v-stack">Stack</button>
+            </div>
+
+            <div class="tab-panel active" id="v-overview">
+                <p class="panel-lead">A diamond's 360° spin is its most valuable asset on a catalogue page — but no
+                    two suppliers deliver it the same way. Some serve a Vision360 viewer backed by encrypted JSON
+                    frame chunks, some an ASP.NET wrapper page with the real player buried in an iframe, some a plain
+                    MP4, a Google Drive link, or base64 blobs. The scraper normalises all of it into one on-disk
+                    format so the storefront only ever speaks one language.</p>
+                <ul class="feature-list">
+                    <li><strong>URL dispatch layer</strong>Nineteen host-specific rules rewrite each supplier link
+                        into a canonical <code>surl → imaged/&lt;id&gt;/0.json</code> form before any download
+                        starts.</li>
+                    <li><strong>Encrypted frame recovery</strong>Vision360 chunks arrive AES-256-CBC encrypted;
+                        the pipeline derives the key/IV, unpads, and rebuilds the full frame sequence.</li>
+                    <li><strong>Graceful degradation</strong>Every branch falls back — probe <code>0.json</code>,
+                        else scrape the inline player script, else download the MP4, else transcode the MOV.</li>
+                    <li><strong>Integrity gate</strong>A completeness check validates <code>info.json</code>, frame
+                        counts, and directory contents before a certificate is marked live.</li>
+                    <li><strong>Bounded concurrency</strong>Semaphore-capped async downloads with retry/backoff so a
+                        slow supplier never stalls the batch.</li>
+                    <li><strong>Backfill CLI</strong><code>--file</code> and <code>--start-date/--end-date</code>
+                        modes replay historical JSON drops without touching the live hourly loop.</li>
+                </ul>
+            </div>
+
+            <div class="tab-panel" id="v-arch">
+                <p class="panel-lead">One entry point, many resolvers, one output contract.</p>
+                <div class="arch-diagram">
+                    <svg viewBox="0 0 900 300" xmlns="http://www.w3.org/2000/svg" width="100%" height="300">
+                        <defs>
+                            <marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+                                <path d="M0,0 L8,4 L0,8 Z" fill="#4CAF50" />
+                            </marker>
+                        </defs>
+
+                        <rect x="15" y="115" width="115" height="66" rx="8" fill="#1a1a1a" stroke="#e67e22"
+                            stroke-width="1.5" />
+                        <text x="72" y="142" fill="#fff" font-size="11" text-anchor="middle"
+                            font-family="monospace">Supplier</text>
+                        <text x="72" y="158" fill="#fff" font-size="11" text-anchor="middle"
+                            font-family="monospace">Link</text>
+                        <text x="72" y="172" fill="#888" font-size="8" text-anchor="middle"
+                            font-family="monospace">+ cert id</text>
+
+                        <line x1="130" y1="148" x2="182" y2="148" stroke="#4CAF50" stroke-width="1.5"
+                            marker-end="url(#arrow2)" />
+
+                        <rect x="187" y="95" width="130" height="106" rx="8" fill="#1a1a1a" stroke="#4CAF50"
+                            stroke-width="1.5" />
+                        <text x="252" y="119" fill="#fff" font-size="11" text-anchor="middle"
+                            font-family="monospace">Dispatch</text>
+                        <text x="252" y="136" fill="#4CAF50" font-size="9" text-anchor="middle"
+                            font-family="monospace">19 host rules</text>
+                        <text x="252" y="155" fill="#888" font-size="8" text-anchor="middle"
+                            font-family="monospace">iframe / param</text>
+                        <text x="252" y="168" fill="#888" font-size="8" text-anchor="middle"
+                            font-family="monospace">surl extraction</text>
+                        <text x="252" y="188" fill="#6e7681" font-size="8" text-anchor="middle"
+                            font-family="monospace">→ canonical URL</text>
+
+                        <line x1="317" y1="125" x2="372" y2="80" stroke="#4CAF50" stroke-width="1.5"
+                            marker-end="url(#arrow2)" />
+                        <line x1="317" y1="148" x2="372" y2="148" stroke="#4CAF50" stroke-width="1.5"
+                            marker-end="url(#arrow2)" />
+                        <line x1="317" y1="172" x2="372" y2="216" stroke="#4CAF50" stroke-width="1.5"
+                            marker-end="url(#arrow2)" />
+
+                        <rect x="377" y="45" width="150" height="62" rx="8" fill="#1a1a1a" stroke="#2980b9"
+                            stroke-width="1.5" />
+                        <text x="452" y="68" fill="#6ea8fe" font-size="10" text-anchor="middle"
+                            font-family="monospace">Vision360 chunks</text>
+                        <text x="452" y="84" fill="#888" font-size="8" text-anchor="middle"
+                            font-family="monospace">0.json → n.json</text>
+                        <text x="452" y="98" fill="#888" font-size="8" text-anchor="middle"
+                            font-family="monospace">AES-256-CBC</text>
+
+                        <rect x="377" y="118" width="150" height="60" rx="8" fill="#1a1a1a" stroke="#8b949e"
+                            stroke-width="1.5" />
+                        <text x="452" y="141" fill="#fff" font-size="10" text-anchor="middle"
+                            font-family="monospace">MP4 / MOV</text>
+                        <text x="452" y="158" fill="#888" font-size="8" text-anchor="middle"
+                            font-family="monospace">stream + transcode</text>
+
+                        <rect x="377" y="189" width="150" height="60" rx="8" fill="#1a1a1a" stroke="#9b59b6"
+                            stroke-width="1.5" />
+                        <text x="452" y="212" fill="#c39bd3" font-size="10" text-anchor="middle"
+                            font-family="monospace">Inline player</text>
+                        <text x="452" y="229" fill="#888" font-size="8" text-anchor="middle"
+                            font-family="monospace">script / base64 / GDrive</text>
+
+                        <line x1="527" y1="76" x2="592" y2="130" stroke="#4CAF50" stroke-width="1.5"
+                            marker-end="url(#arrow2)" />
+                        <line x1="527" y1="148" x2="592" y2="148" stroke="#4CAF50" stroke-width="1.5"
+                            marker-end="url(#arrow2)" />
+                        <line x1="527" y1="219" x2="592" y2="167" stroke="#4CAF50" stroke-width="1.5"
+                            marker-end="url(#arrow2)" />
+
+                        <rect x="597" y="112" width="130" height="72" rx="8" fill="#1a1a1a" stroke="#27ae60"
+                            stroke-width="1.5" />
+                        <text x="662" y="136" fill="#fff" font-size="11" text-anchor="middle"
+                            font-family="monospace">Validate</text>
+                        <text x="662" y="153" fill="#888" font-size="8" text-anchor="middle"
+                            font-family="monospace">info.json + frames</text>
+                        <text x="662" y="170" fill="#888" font-size="8" text-anchor="middle"
+                            font-family="monospace">retry on gaps</text>
+
+                        <line x1="727" y1="148" x2="782" y2="148" stroke="#4CAF50" stroke-width="1.5"
+                            marker-end="url(#arrow2)" />
+
+                        <rect x="787" y="112" width="100" height="72" rx="8" fill="#1a1a1a" stroke="#4CAF50"
+                            stroke-width="1.5" />
+                        <text x="837" y="136" fill="#fff" font-size="10" text-anchor="middle"
+                            font-family="monospace">NAS store</text>
+                        <text x="837" y="155" fill="#4CAF50" font-size="9" text-anchor="middle"
+                            font-family="monospace">+ MySQL</text>
+                        <text x="837" y="171" fill="#888" font-size="8" text-anchor="middle"
+                            font-family="monospace">cert flags</text>
+
+                        <line x1="837" y1="184" x2="837" y2="240" stroke="#4CAF50" stroke-width="1.5"
+                            marker-end="url(#arrow2)" />
+                        <text x="837" y="262" fill="#4CAF50" font-size="10" text-anchor="middle"
+                            font-family="monospace">FastAPI viewer</text>
+                    </svg>
+                </div>
+            </div>
+
+            <div class="tab-panel" id="v-hosts">
+                <p class="panel-lead">Each supplier platform needed its own resolution strategy. Filter the list, or
+                    click a host to load a sample link into the playground.</p>
+                <div class="filter-bar">
+                    <input type="text" id="hostFilter" placeholder="Filter hosts — try &quot;360&quot; or &quot;s3&quot;…"
+                        aria-label="Filter supported hosts">
+                    <span class="filter-count" id="hostCount"></span>
+                </div>
+                <div class="host-grid" id="hostGrid"></div>
+                <p style="font-size:0.78em;color:#999;margin-top:14px;">
+                    <i class="fa-solid fa-circle-info"></i> Legend —
+                    <b>frames</b>: encrypted Vision360 JSON ·
+                    <b>video</b>: direct MP4/MOV ·
+                    <b>scrape</b>: player script or iframe must be parsed first
+                </p>
+            </div>
+
+            <div class="tab-panel" id="v-play">
+                <p class="panel-lead">A working model of the dispatch layer. Paste a supplier viewer URL (or pick a
+                    sample) and watch it resolve to the asset path the pipeline would actually fetch.</p>
+                <div class="playground">
+                    <label for="pgInput">Supplier video URL</label>
+                    <div class="pg-input-row">
+                        <input type="text" id="pgInput"
+                            value="https://www.pkstone.co.in/video.aspx?vstr=715803201&amp;ov=t"
+                            aria-label="Supplier video URL">
+                        <button class="pg-btn" id="pgRun">Resolve →</button>
+                    </div>
+                    <div class="pg-samples" id="pgSamples"></div>
+                    <div class="pg-out" id="pgOut"></div>
+                </div>
+            </div>
+
+            <div class="tab-panel" id="v-stack">
+                <div class="stack-grid">
+                    <div class="stack-box">
+                        <h5>Async Core</h5>
+                        <div class="skill-tags"><span>asyncio</span><span>aiohttp</span><span>httpx</span><span>aiofiles</span>
+                        </div>
+                    </div>
+                    <div class="stack-box">
+                        <h5>Parsing</h5>
+                        <div class="skill-tags"><span>BeautifulSoup</span><span>regex</span><span>brotli/gzip</span>
+                        </div>
+                    </div>
+                    <div class="stack-box">
+                        <h5>Crypto &amp; Media</h5>
+                        <div class="skill-tags"><span>PyCryptodome</span><span>AES-CBC</span><span>FFmpeg</span>
+                        </div>
+                    </div>
+                    <div class="stack-box">
+                        <h5>Serving &amp; Storage</h5>
+                        <div class="skill-tags"><span>FastAPI</span><span>SQLAlchemy</span><span>MySQL</span><span>NAS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </article>
+
+        <!-- ============ PROJECT 2: DIAMOND DATA SCRAPING ============ -->
+        <article class="project-card" id="proj-data">
+            <div class="project-head">
+                <div class="project-head-icon icon-data"><i class="fa-solid fa-chart-line"></i></div>
+                <div>
+                    <span class="tag tag-blue">Production · TDP</span>
+                    <h3>Multi-Region Diamond Price Intelligence</h3>
+                    <p class="project-tagline">Scrapes competitor inventories across four markets, matches stones by
+                        certificate number, and turns raw listings into weekly price-delta tables.</p>
+                </div>
+            </div>
+
+            <div class="metric-row">
+                <div class="metric">
+                    <div class="num" data-count="4">4</div>
+                    <div class="lbl">Regions</div>
+                </div>
+                <div class="metric">
+                    <div class="num" data-count="13">13</div>
+                    <div class="lbl">Vendor Scrapers</div>
+                </div>
+                <div class="metric">
+                    <div class="num" data-count="4">4</div>
+                    <div class="lbl">Compare Datasets</div>
+                </div>
+                <div class="metric">
+                    <div class="num">Weekly</div>
+                    <div class="lbl">Automated Runs</div>
+                </div>
+            </div>
+
+            <div class="tabs" role="tablist">
+                <button class="tab-btn active" data-panel="d-overview">Overview</button>
+                <button class="tab-btn" data-panel="d-pipeline">Pipeline</button>
+                <button class="tab-btn" data-panel="d-regions">Regions</button>
+                <button class="tab-btn" data-panel="d-arch">Architecture</button>
+                <button class="tab-btn" data-panel="d-stack">Stack</button>
+            </div>
+
+            <div class="tab-panel active" id="d-overview">
+                <p class="panel-lead">Diamond pricing only means something in context: the same GIA-certified stone
+                    can sit on four competitor sites at four different prices. Because the certificate number is a
+                    global unique key, matching on it turns scattered listings into a true like-for-like price
+                    comparison — per region, refreshed every week without anyone touching it.</p>
+                <ul class="feature-list">
+                    <li><strong>Certificate-keyed matching</strong>Stones are joined on certificate number, so a
+                        comparison is always the same physical diamond — not a lookalike by specs.</li>
+                    <li><strong>Anti-bot HTTP</strong><code>curl_cffi</code> TLS fingerprint impersonation plus
+                        rotating user-agents to survive Cloudflare-fronted vendor APIs.</li>
+                    <li><strong>Checkpoint resume</strong>A checkpoint is written after every batch — a crash 90%
+                        through a 76 MB run resumes from the last completed page, not from zero.</li>
+                    <li><strong>Fault-isolated scheduler</strong>Per-script 3-hour timeout with one retry; a failed
+                        vendor is skipped and the pipeline continues instead of dying.</li>
+                    <li><strong>IP rotation</strong>OpenVPN config rotation for the vendors that rate-limit by
+                        source IP on long runs.</li>
+                    <li><strong>Atomic publish</strong>Comparison tables are truncated and bulk-loaded into
+                        PostgreSQL, so readers never see a half-written week.</li>
+                </ul>
+            </div>
+
+            <div class="tab-panel" id="d-pipeline">
+                <p class="panel-lead">Four ordered stages per region — click a stage for detail.</p>
+                <div class="stepper" id="dSteps">
+                    <button class="step-btn active" data-step="0"><b>Stage 01</b>Baseline scrape</button>
+                    <button class="step-btn" data-step="1"><b>Stage 02</b>Vendor scrape</button>
+                    <button class="step-btn" data-step="2"><b>Stage 03</b>Compare engine</button>
+                    <button class="step-btn" data-step="3"><b>Stage 04</b>Load &amp; publish</button>
+                </div>
+                <div class="step-detail" id="dStepDetail"></div>
+            </div>
+
+            <div class="tab-panel" id="d-regions">
+                <p class="panel-lead">Same architecture, four markets — each with its own baseline vendor, competitor
+                    set, run day, and table namespace.</p>
+                <div class="region-switch" id="regionSwitch"></div>
+                <div class="region-panel" id="regionPanel"></div>
+            </div>
+
+            <div class="tab-panel" id="d-arch">
+                <p class="panel-lead">Scrape → match → publish, with the scheduler as the only long-running process.
+                </p>
+                <div class="arch-diagram">
+                    <svg viewBox="0 0 900 280" xmlns="http://www.w3.org/2000/svg" width="100%" height="280">
+                        <defs>
+                            <marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+                                <path d="M0,0 L8,4 L0,8 Z" fill="#4CAF50" />
+                            </marker>
+                        </defs>
+
+                        <rect x="15" y="100" width="118" height="76" rx="8" fill="#1a1a1a" stroke="#4CAF50"
+                            stroke-width="1.5" />
+                        <text x="74" y="126" fill="#fff" font-size="11" text-anchor="middle"
+                            font-family="monospace">Scheduler</text>
+                        <text x="74" y="144" fill="#888" font-size="8" text-anchor="middle"
+                            font-family="monospace">weekly, per region</text>
+                        <text x="74" y="160" fill="#888" font-size="8" text-anchor="middle"
+                            font-family="monospace">3h timeout + retry</text>
+
+                        <line x1="133" y1="138" x2="187" y2="138" stroke="#4CAF50" stroke-width="1.5"
+                            marker-end="url(#arrow3)" />
+
+                        <rect x="192" y="58" width="146" height="160" rx="8" fill="#1a1a1a" stroke="#2980b9"
+                            stroke-width="1.5" />
+                        <text x="265" y="82" fill="#fff" font-size="11" text-anchor="middle"
+                            font-family="monospace">Scraper Fleet</text>
+                        <rect x="206" y="94" width="118" height="17" rx="3" fill="#132030" />
+                        <text x="265" y="107" fill="#6ea8fe" font-size="8.5" text-anchor="middle"
+                            font-family="monospace">GraphQL baseline</text>
+                        <rect x="206" y="116" width="118" height="17" rx="3" fill="#132030" />
+                        <text x="265" y="129" fill="#6ea8fe" font-size="8.5" text-anchor="middle"
+                            font-family="monospace">REST + HTML vendors</text>
+                        <rect x="206" y="138" width="118" height="17" rx="3" fill="#132030" />
+                        <text x="265" y="151" fill="#6ea8fe" font-size="8.5" text-anchor="middle"
+                            font-family="monospace">curl_cffi anti-bot</text>
+                        <rect x="206" y="160" width="118" height="17" rx="3" fill="#132030" />
+                        <text x="265" y="173" fill="#6ea8fe" font-size="8.5" text-anchor="middle"
+                            font-family="monospace">VPN rotation</text>
+                        <rect x="206" y="182" width="118" height="17" rx="3" fill="#132030" />
+                        <text x="265" y="195" fill="#6ea8fe" font-size="8.5" text-anchor="middle"
+                            font-family="monospace">checkpoint resume</text>
+
+                        <line x1="338" y1="138" x2="392" y2="138" stroke="#4CAF50" stroke-width="1.5"
+                            marker-end="url(#arrow3)" />
+
+                        <rect x="397" y="100" width="124" height="76" rx="8" fill="#1a1a1a" stroke="#e67e22"
+                            stroke-width="1.5" />
+                        <text x="459" y="126" fill="#fff" font-size="11" text-anchor="middle"
+                            font-family="monospace">CSV staging</text>
+                        <text x="459" y="144" fill="#888" font-size="8" text-anchor="middle"
+                            font-family="monospace">per vendor</text>
+                        <text x="459" y="160" fill="#888" font-size="8" text-anchor="middle"
+                            font-family="monospace">+ progress JSON</text>
+
+                        <line x1="521" y1="138" x2="575" y2="138" stroke="#4CAF50" stroke-width="1.5"
+                            marker-end="url(#arrow3)" />
+
+                        <rect x="580" y="90" width="140" height="96" rx="8" fill="#1a1a1a" stroke="#9b59b6"
+                            stroke-width="1.5" />
+                        <text x="650" y="114" fill="#fff" font-size="11" text-anchor="middle"
+                            font-family="monospace">Compare Engine</text>
+                        <text x="650" y="133" fill="#c39bd3" font-size="9" text-anchor="middle"
+                            font-family="monospace">join on cert no.</text>
+                        <text x="650" y="151" fill="#888" font-size="8" text-anchor="middle"
+                            font-family="monospace">Δ absolute + Δ %</text>
+                        <text x="650" y="167" fill="#888" font-size="8" text-anchor="middle"
+                            font-family="monospace">common / all / partial</text>
+
+                        <line x1="720" y1="138" x2="774" y2="138" stroke="#4CAF50" stroke-width="1.5"
+                            marker-end="url(#arrow3)" />
+
+                        <rect x="779" y="100" width="106" height="76" rx="8" fill="#1a1a1a" stroke="#27ae60"
+                            stroke-width="1.5" />
+                        <text x="832" y="126" fill="#fff" font-size="10" text-anchor="middle"
+                            font-family="monospace">PostgreSQL</text>
+                        <text x="832" y="145" fill="#888" font-size="8" text-anchor="middle"
+                            font-family="monospace">truncate +</text>
+                        <text x="832" y="158" fill="#888" font-size="8" text-anchor="middle"
+                            font-family="monospace">bulk insert</text>
+
+                        <line x1="832" y1="176" x2="832" y2="228" stroke="#4CAF50" stroke-width="1.5"
+                            marker-end="url(#arrow3)" />
+                        <text x="832" y="250" fill="#4CAF50" font-size="10" text-anchor="middle"
+                            font-family="monospace">FastAPI dashboard</text>
+
+                        <text x="74" y="250" fill="#6e7681" font-size="8.5" text-anchor="middle"
+                            font-family="monospace">status.json + logs</text>
+                        <line x1="74" y1="176" x2="74" y2="230" stroke="#333" stroke-width="1.5"
+                            marker-end="url(#arrow3)" />
+                    </svg>
+                </div>
+            </div>
+
+            <div class="tab-panel" id="d-stack">
+                <div class="stack-grid">
+                    <div class="stack-box">
+                        <h5>Scraping</h5>
+                        <div class="skill-tags"><span>curl_cffi</span><span>aiohttp</span><span>BeautifulSoup</span><span>fake-useragent</span>
+                        </div>
+                    </div>
+                    <div class="stack-box">
+                        <h5>Data</h5>
+                        <div class="skill-tags"><span>pandas</span><span>PostgreSQL</span><span>psycopg2</span>
+                        </div>
+                    </div>
+                    <div class="stack-box">
+                        <h5>Orchestration</h5>
+                        <div class="skill-tags"><span>schedule</span><span>OpenVPN rotation</span><span>checkpointing</span>
+                        </div>
+                    </div>
+                    <div class="stack-box">
+                        <h5>Surface</h5>
+                        <div class="skill-tags"><span>FastAPI</span><span>uvicorn</span><span>OpenCV (QR)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </article>
     </section>
 
     <section class="deep-case fade-in">
@@ -1082,6 +2088,291 @@
             });
         }, { threshold: 0.15 });
         document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+        /* ================= FLAGSHIP PROJECTS ================= */
+
+        // --- Tabs (scoped per project card) ---
+        document.querySelectorAll('.project-card').forEach(card => {
+            const btns = card.querySelectorAll('.tab-btn');
+            btns.forEach(btn => btn.addEventListener('click', () => {
+                btns.forEach(b => b.classList.remove('active'));
+                card.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+                btn.classList.add('active');
+                card.querySelector('#' + btn.dataset.panel).classList.add('active');
+            }));
+        });
+
+        // --- Supported host resolvers ---
+        const HOSTS = [
+            { h: '360diamondvideo.com', m: 'frames', s: 'https://360diamondvideo.com/media/JO-68489/JO-68489.html' },
+            { h: 'ctsurat.in', m: 'frames', s: 'https://ctsurat.in/viewer/vision360.html?d=CT-1042' },
+            { h: 'cutwise.com', m: 'frames', s: 'https://cutwise.com/diamond/round-1ct-abc123' },
+            { h: 'diamondview.in', m: 'frames', s: 'https://diamondview.in/viewer/vision360.html?d=DV-77120' },
+            { h: 'dna.diamondvid.com', m: 'frames', s: 'https://dna.diamondvid.com/?id=DVID-4471' },
+            { h: 'dna.parinlabgrown.com', m: 'frames', s: 'https://dna.parinlabgrown.com/PLG-33019' },
+            { h: 'ds-360.jaykar.co.in', m: 'scrape', s: 'https://ds-360.jaykar.co.in/viewer/JK-9912.html' },
+            { h: 'hrcdiamonds.com', m: 'video', s: 'https://hrcdiamonds.com/video.aspx?packetno=HRC-5521' },
+            { h: 'nivoda-inhousemedia.s3.amazonaws.com', m: 'video', s: 'https://nivoda-inhousemedia.s3.amazonaws.com/NIV-8842.mp4' },
+            { h: 'photo.diamondasset.in', m: 'frames', s: 'https://photo.diamondasset.in/vision360.html?d=DA-6610' },
+            { h: 'pkstone.co.in', m: 'scrape', s: 'https://www.pkstone.co.in/video.aspx?vstr=715803201&ov=t' },
+            { h: 'redexim.co.in', m: 'video', s: 'https://redexim.co.in/api/stone-images/MS4-88/VIDEO/MS4-88.mp4' },
+            { h: 'sundiam.co.in', m: 'frames', s: 'https://sundiam.co.in/viewer/vision360.html?d=SD-2201' },
+            { h: 'v360.in', m: 'frames', s: 'https://v360.in/detail/3703_C1742-7E' },
+            { h: 'varnivideo.com', m: 'frames', s: 'https://view.varnivideo.com/?d=STE-9461' },
+            { h: 'video.diamondasset.in', m: 'frames', s: 'https://video.diamondasset.in/vision360.html?d=DA-3390' },
+            { h: 'video.s360.services', m: 'frames', s: 'https://video.s360.services/vision360.html?d=S360-1188' },
+            { h: 'viw-us.s3.amazonaws.com', m: 'frames', s: 'https://viw-us.s3.amazonaws.com/vision360.html?d=VIW-7013' },
+            { h: 'workshop.360view.link', m: 'frames', s: 'https://workshop.360view.link/360viewer/360view.html?d=WS-4402' }
+        ];
+
+        const hostGrid = document.getElementById('hostGrid');
+        const hostCount = document.getElementById('hostCount');
+        const pgInput = document.getElementById('pgInput');
+
+        function renderHosts(filter) {
+            const q = (filter || '').trim().toLowerCase();
+            let shown = 0;
+            hostGrid.innerHTML = '';
+            HOSTS.forEach(item => {
+                if (q && !item.h.toLowerCase().includes(q) && !item.m.includes(q)) return;
+                shown++;
+                const chip = document.createElement('button');
+                chip.className = 'host-chip';
+                chip.type = 'button';
+                chip.title = 'Load a sample link for ' + item.h + ' into the playground';
+                chip.innerHTML = item.h + '<span class="mode">· ' + item.m + '</span>';
+                chip.addEventListener('click', () => {
+                    pgInput.value = item.s;
+                    document.querySelector('#proj-video .tab-btn[data-panel="v-play"]').click();
+                    runResolver();
+                    document.getElementById('proj-video').scrollIntoView({ behavior: 'smooth', block: 'center' });
+                });
+                hostGrid.appendChild(chip);
+            });
+            hostCount.textContent = shown + ' of ' + HOSTS.length + ' hosts';
+        }
+        renderHosts('');
+        document.getElementById('hostFilter').addEventListener('input', e => renderHosts(e.target.value));
+
+        // --- Resolver playground: a working model of the dispatch layer ---
+        function qp(url) {
+            const out = {};
+            const qs = url.split('?').slice(1).join('?');
+            qs.split('&').forEach(pair => {
+                if (!pair) return;
+                const i = pair.indexOf('=');
+                if (i > 0) out[decodeURIComponent(pair.slice(0, i))] = decodeURIComponent(pair.slice(i + 1));
+            });
+            return out;
+        }
+        function stoneId(url) {
+            const p = qp(url);
+            return p.vstr || p.stoneId || p.stoneid || p.d || p.idv || p.packetno ||
+                p.PacketNo || p.SinglePieceStockId || p.Lotid || p.id ||
+                url.replace(/[?#].*$/, '').replace(/\/$/, '').split('/').pop().replace(/\.(html|mp4|mov)$/i, '');
+        }
+        function framesFrom(surl, id) {
+            const base = surl.replace(/\/$/, '') + (/imaged$/.test(surl.replace(/\/$/, '')) ? '' : '/imaged');
+            return base + '/' + id + '/0.json';
+        }
+
+        function resolve(url) {
+            const u = url.trim();
+            const l = u.toLowerCase();
+            const id = stoneId(u);
+            if (!u) return null;
+
+            if (l.includes('drive.google.com/file/d'))
+                return { rule: 'drive.google.com', norm: 'file id extracted from path', asset: 'gdown → ' + id + '.mp4', type: 'mp4' };
+
+            if (l.includes('nivoda-inhousemedia.s3.amazonaws.com'))
+                return { rule: 'nivoda S3', norm: 'HEAD request — verify Content-Type is video/mp4', asset: u, type: 'mp4' };
+
+            if (l.includes('pkstone.co.in') && l.includes('video.aspx'))
+                return {
+                    rule: 'pkstone.co.in wrapper', norm: 'fetch page → read <iframe> src → extract surl from the viewer\'s Vision360({…}) script',
+                    asset: framesFrom('https://pkstone.co.in/PK/v360/', id), type: 'vision360'
+                };
+
+            if (l.includes('hrcdiamonds.com'))
+                return {
+                    rule: 'hrcdiamonds.com', norm: 'packetno → media bucket path',
+                    asset: 'https://mediadiamonds.s3.ap-south-1.amazonaws.com/viewer4/imaged/' + id + '/' + id + '.mp4', type: 'mp4'
+                };
+
+            if (l.includes('cutwise.com'))
+                return { rule: 'cutwise.com', norm: 'parse app.registerScreen() → vindex.json', asset: 'baseUri + f1..fN.jpg (frame sequence)', type: 'vision360' };
+
+            if (l.includes('ds-360.jaykar.co.in'))
+                return {
+                    rule: 'ds-360.jaykar.co.in', norm: u.endsWith('.html') ? 'HTML variant → parse image manifest' : 'base64 variant → decode inline blobs',
+                    asset: 'per-frame JPEG download → imagedata/<cert>/', type: 'vision360'
+                };
+
+            const SURL = [
+                ['diamondview.in', 'https://diamondview.in/d-files/json/'],
+                ['sundiam.co.in', 'https://sundiam.co.in/d-files/json/'],
+                ['ctsurat.in', 'https://ctsurat.in/'],
+                ['varnivideo.com', 'https://views.varnivideo.com/imaged/'],
+                ['360diamondvideo.com', 'https://360diamondvideo.com/media/'],
+                ['v360.in/detail/', 'https://v3603707.v360.in/'],
+                ['workshop.360view.link', 'https://data1.360view.link/data/1/imaged/'],
+                ['video.diamondasset.in', 'https://video.diamondasset.in:8080/imaged/imaged/'],
+                ['photo.diamondasset.in', 'https://photo.diamondasset.in:8080/imaged/imaged/'],
+                ['video.s360.services', 'https://video.s360.services/imaged/'],
+                ['viw-us.s3.amazonaws.com', 'https://viw-us.s3.amazonaws.com/'],
+                ['dna.parinlabgrown.com', 'https://plg.blob.core.windows.net/plg/www/viewer3/imaged/'],
+                ['dna.diamondvid.com', 'https://diamondvid.blob.core.windows.net/diamond-vid/www/viewer3/']
+            ];
+            for (const [host, surl] of SURL) {
+                if (l.includes(host)) return {
+                    rule: host, norm: 'append &surl=' + surl + ' and d=' + id,
+                    asset: framesFrom(surl, id), type: 'vision360'
+                };
+            }
+
+            if (l.includes('surl='))
+                return { rule: 'generic surl carrier', norm: 'read d + surl straight off the query string', asset: framesFrom(u.split('surl=').pop(), id), type: 'vision360' };
+
+            if (l.endsWith('.mov'))
+                return { rule: 'direct .mov', norm: 'stream download', asset: u + ' → FFmpeg transcode to .mp4', type: 'mp4' };
+
+            if (l.endsWith('.mp4') || l.includes('.mp4'))
+                return {
+                    rule: 'direct .mp4', norm: 'probe sibling 0.json first — frames beat video when both exist',
+                    asset: u.replace(/\/[^/]+$/, '') + '/0.json  ↦ fallback: ' + u, type: 'mp4'
+                };
+
+            if (l.includes('gem360'))
+                return { rule: 'gem360', norm: 'scrape moviename → imaged path', asset: '…/' + id + '/0.json (chunks 1–5)', type: 'gem360' };
+
+            if (l.endsWith('.html') || l.includes('labgrownforever'))
+                return { rule: 'inline player page', norm: 'fetch page → locate the Vision360 script block', asset: 'strJSON0…strJSONn parsed straight out of the page', type: 'vision360' };
+
+            return { rule: 'no host rule matched', norm: 'falls through to the generic crawler: fetch the page and hunt for a viewer config', asset: 'unresolved — logged for a new resolver', type: 'unresolved' };
+        }
+
+        const pgOut = document.getElementById('pgOut');
+        function row(k, v, cls, delay) {
+            return '<div class="pg-step" style="animation-delay:' + delay + 'ms"><span class="k">' + k +
+                '</span><span class="v ' + (cls || '') + '">' + v + '</span></div>';
+        }
+        function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+
+        function runResolver() {
+            const r = resolve(pgInput.value);
+            if (!r) return;
+            const bad = r.type === 'unresolved';
+            pgOut.style.display = 'block';
+            pgOut.innerHTML =
+                row('input', esc(pgInput.value.trim()), '', 0) +
+                row('matched rule', esc(r.rule), bad ? 'warn' : 'ok', 90) +
+                row('normalise', esc(r.norm), '', 180) +
+                row('fetch', esc(r.asset), '', 270) +
+                row('output', bad ? 'no asset — needs a new resolver' : esc(r.type) + ' → stored under imaged/&lt;cert_id&gt;/',
+                    bad ? 'warn' : 'ok', 360);
+        }
+        document.getElementById('pgRun').addEventListener('click', runResolver);
+        pgInput.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); runResolver(); } });
+
+        const pgSampleUrls = [
+            'https://www.pkstone.co.in/video.aspx?vstr=715803201&ov=t',
+            'https://v360.in/detail/3703_C1742-7E',
+            'https://hrcdiamonds.com/video.aspx?packetno=HRC-5521',
+            'https://cdn.example-supplier.com/media/AB-9931/video.mp4',
+            'https://unknown-supplier.io/spin?stone=XY-1'
+        ];
+        const pgSamples = document.getElementById('pgSamples');
+        pgSampleUrls.forEach(s => {
+            const b = document.createElement('button');
+            b.type = 'button';
+            b.textContent = s.length > 46 ? s.slice(0, 44) + '…' : s;
+            b.title = s;
+            b.addEventListener('click', () => { pgInput.value = s; runResolver(); });
+            pgSamples.appendChild(b);
+        });
+        runResolver();
+
+        // --- Pipeline stepper ---
+        const STEPS = [
+            'Hits the baseline vendor\'s <b>GraphQL API</b> through <code>curl_cffi</code>, paginating 500–2,000 stones per batch across ~20 parallel workers with a 2–5 minute cooldown between batches. A checkpoint file lands after every batch, so a crash never costs more than one page.',
+            'Each competitor gets its own adapter — REST where there is an API, parsed HTML where there is not — running 3–15 workers tuned to that vendor\'s rate limit, with exponential backoff on <code>429</code>/<code>503</code> and optional OpenVPN IP rotation for the strict ones.',
+            'Every vendor CSV is loaded into <b>pandas</b> and joined on <b>certificate number</b>, producing absolute and percentage deltas against the baseline plus a post-discount column. Four datasets come out: <code>common</code>, <code>all</code>, <code>partial</code>, and vendor overlap.',
+            'The region\'s tables are truncated and bulk-inserted inside a single transaction so readers never see a half-written week, followed by a <code>diamond_status</code> metadata row the dashboard uses to show data freshness.'
+        ];
+        const stepDetail = document.getElementById('dStepDetail');
+        const stepBtns = document.querySelectorAll('#dSteps .step-btn');
+        stepBtns.forEach(b => b.addEventListener('click', () => {
+            stepBtns.forEach(x => x.classList.remove('active'));
+            b.classList.add('active');
+            stepDetail.innerHTML = STEPS[+b.dataset.step];
+        }));
+        stepDetail.innerHTML = STEPS[0];
+
+        // --- Region switcher ---
+        const REGIONS = [
+            {
+                key: 'USA', baseline: 'Precious Carbon', vendors: ['Brilliance', 'Loose-Grown'], day: 'Monday 02:00',
+                tables: ['compare_common', 'compare_all', 'compare_partial', 'compare_br_vs_lg', 'diamond_status']
+            },
+            {
+                key: 'UK', baseline: 'ROUK', vendors: ['Diamond Heaven', 'Abelini'], day: 'Wednesday 02:00',
+                tables: ['uk_compare_common', 'uk_compare_all', 'uk_compare_partial', 'uk_diamond_status']
+            },
+            {
+                key: 'Australia', baseline: 'ROA', vendors: ['Cullen Jewellery', 'GS Diamonds'], day: 'Friday 02:00',
+                tables: ['roa_compare_common', 'roa_compare_all', 'roa_compare_partial', 'roa_compare_vendor_overlap', 'roa_diamond_status']
+            },
+            {
+                key: 'Germany', baseline: 'ROG', vendors: ['77 Diamonds', 'Novita', 'Renesim'], day: 'Sunday 02:00',
+                tables: ['rog_compare_common', 'rog_compare_all', 'rog_compare_partial', 'rog_diamond_status']
+            }
+        ];
+        const regionSwitch = document.getElementById('regionSwitch');
+        const regionPanel = document.getElementById('regionPanel');
+        function paintRegion(r) {
+            regionPanel.innerHTML =
+                '<div class="region-meta">' +
+                '<div><span>Baseline</span><b>' + r.baseline + '</b></div>' +
+                '<div><span>Vendors compared</span><b>' + r.vendors.length + '</b></div>' +
+                '<div><span>Scheduled run</span><b>' + r.day + '</b></div>' +
+                '<div><span>Tables published</span><b>' + r.tables.length + '</b></div>' +
+                '</div>' +
+                '<div class="vendor-row"><span class="vendor-pill baseline">' + r.baseline + ' · baseline</span>' +
+                r.vendors.map(v => '<span class="vendor-pill">' + v + '</span>').join('') + '</div>' +
+                '<div class="table-list">' + r.tables.map(t => '<span>' + t + '</span>').join('') + '</div>';
+        }
+        REGIONS.forEach((r, i) => {
+            const b = document.createElement('button');
+            b.type = 'button';
+            b.className = 'region-btn' + (i === 0 ? ' active' : '');
+            b.textContent = r.key;
+            b.addEventListener('click', () => {
+                regionSwitch.querySelectorAll('.region-btn').forEach(x => x.classList.remove('active'));
+                b.classList.add('active');
+                paintRegion(r);
+            });
+            regionSwitch.appendChild(b);
+        });
+        paintRegion(REGIONS[0]);
+
+        // --- Count-up metrics (fire once, on first scroll into view) ---
+        const counters = document.querySelectorAll('[data-count]');
+        const countObserver = new IntersectionObserver((entries, obs) => {
+            entries.forEach(entry => {
+                if (!entry.isIntersecting) return;
+                const el = entry.target;
+                const target = +el.dataset.count;
+                let cur = 0;
+                const tick = setInterval(() => {
+                    cur += Math.max(1, Math.ceil(target / 22));
+                    if (cur >= target) { cur = target; clearInterval(tick); }
+                    el.textContent = cur;
+                }, 35);
+                obs.unobserve(el);
+            });
+        }, { threshold: 0.4 });
+        counters.forEach(c => countObserver.observe(c));
     </script>
 </body>
 
