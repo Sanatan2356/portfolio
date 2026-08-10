@@ -1431,8 +1431,7 @@
 
     <section id="projects" class="projects fade-in">
         <h2>Flagship Systems</h2>
-        <p class="section-sub">Two production pipelines I own end-to-end at TDP. Click through the tabs — the
-            resolver playground and region switcher are live.</p>
+        <p class="section-sub">Two production pipelines I own end-to-end at TDP.</p>
 
         <!-- ============ PROJECT 1: 360 VIDEO SCRAPER ============ -->
         <article class="project-card" id="proj-video">
@@ -1469,8 +1468,6 @@
             <div class="tabs" role="tablist">
                 <button class="tab-btn active" data-panel="v-overview">Overview</button>
                 <button class="tab-btn" data-panel="v-arch">Architecture</button>
-                <button class="tab-btn" data-panel="v-hosts">Host Resolvers</button>
-                <button class="tab-btn" data-panel="v-play">Resolver Playground</button>
                 <button class="tab-btn" data-panel="v-stack">Stack</button>
             </div>
 
@@ -2148,7 +2145,8 @@
                 chip.innerHTML = item.h + '<span class="mode">· ' + item.m + '</span>';
                 chip.addEventListener('click', () => {
                     pgInput.value = item.s;
-                    document.querySelector('#proj-video .tab-btn[data-panel="v-play"]').click();
+                    const playgroundTab = document.querySelector('#proj-video .tab-btn[data-panel="v-play"]');
+                    if (playgroundTab) playgroundTab.click();
                     runResolver();
                     document.getElementById('proj-video').scrollIntoView({ behavior: 'smooth', block: 'center' });
                 });
