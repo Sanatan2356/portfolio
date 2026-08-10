@@ -1275,41 +1275,496 @@
             color: #4CAF50;
             display: none;
         }
+
+        /* Aptifolio-inspired portfolio presentation */
+        :root {
+            --bg-dark: #050807;
+            --bg-dark-2: #08100d;
+            --text-light: #f4fff9;
+            --text-muted: #8c9c95;
+            --text-muted-2: #c7d5cf;
+            --border-dark: #16352a;
+            --accent: #00f29a;
+            --accent-soft: rgba(0, 242, 154, 0.12);
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body,
+        body.light-mode {
+            background: #050807;
+            color: var(--text-light);
+            font-family: 'Trebuchet MS', 'Segoe UI', sans-serif;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            opacity: 0.38;
+            background-image: radial-gradient(circle at 12% 18%, var(--accent) 0 1px, transparent 2px),
+                radial-gradient(circle at 77% 12%, var(--accent) 0 1px, transparent 2px),
+                radial-gradient(circle at 91% 42%, var(--accent) 0 1px, transparent 2px),
+                radial-gradient(circle at 8% 72%, var(--accent) 0 1px, transparent 2px),
+                radial-gradient(circle at 63% 78%, var(--accent) 0 1px, transparent 2px);
+            background-size: 280px 240px, 360px 310px, 420px 370px, 330px 290px, 500px 440px;
+            z-index: -1;
+        }
+
+        #networkCanvas,
+        #cursorCanvas {
+            position: fixed;
+            inset: 0;
+            width: 100vw;
+            height: 100vh;
+            pointer-events: none;
+        }
+
+        #networkCanvas {
+            z-index: 0;
+        }
+
+        #cursorCanvas {
+            z-index: 9999;
+        }
+
+        .navbar,
+        .hero,
+        .stats-bar,
+        .about-section,
+        .skills-section,
+        .case-studies,
+        .projects,
+        .testimonials,
+        .recent-work,
+        .contact,
+        footer {
+            position: relative;
+            z-index: 1;
+        }
+
+        .navbar {
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            width: 100%;
+            max-width: calc(100% - 32px);
+            margin: 0 auto;
+            padding: 18px 14px 10px;
+            justify-content: center;
+            gap: 0;
+            background: rgba(5, 8, 7, 0.74);
+            border: 0;
+            border-bottom: 1px solid rgba(0, 242, 154, 0.26);
+            border-radius: 0;
+            box-shadow: none;
+            backdrop-filter: blur(12px);
+        }
+
+        .logo {
+            display: none;
+        }
+
+        .logo span {
+            color: #6aa895;
+        }
+
+        .nav-links {
+            gap: 5px;
+        }
+
+        .nav-links a,
+        .nav-icons a,
+        .theme-toggle {
+            color: var(--accent);
+            transition: color 0.2s ease, background 0.2s ease;
+        }
+
+        .nav-links a {
+            padding: 0 14px;
+            font-size: 1.05em;
+            border-radius: 999px;
+        }
+
+        .nav-links a:hover,
+        .nav-icons a:hover,
+        .theme-toggle:hover {
+            color: var(--accent);
+            background: var(--accent-soft);
+        }
+
+        .nav-icons {
+            gap: 8px;
+            align-items: center;
+        }
+
+        .nav-icons a {
+            padding: 7px;
+        }
+
+        .theme-toggle {
+            padding: 7px;
+            border: 0;
+            background: transparent;
+            font-size: 0;
+            cursor: pointer;
+        }
+
+        .theme-toggle i {
+            font-size: 0.9rem;
+        }
+
+        .hero {
+            min-height: 560px;
+            flex-direction: column-reverse;
+            justify-content: center;
+            gap: 22px;
+            padding: 44px 24px 52px;
+            text-align: center;
+            background: transparent;
+        }
+
+        .hero-text {
+            max-width: 720px;
+        }
+
+        .hero-text h1 {
+            margin-bottom: 10px;
+            color: var(--accent);
+            font-size: clamp(2.5rem, 7vw, 4.2rem);
+            letter-spacing: -0.04em;
+        }
+
+        .hero-text p {
+            max-width: 600px;
+            margin: 0 auto 26px;
+            color: #9eb3aa;
+            font-size: 1em;
+        }
+
+        .hero-role {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin: 0 auto 12px;
+            padding: 9px 16px;
+            border: 1px solid #164c37;
+            border-radius: 999px;
+            color: var(--accent);
+            font-weight: 700;
+        }
+
+        .hero-location {
+            margin-bottom: 34px;
+            color: #9aaca5;
+        }
+
+        .hero-location i {
+            margin-right: 8px;
+        }
+
+        .hero-contact-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 34px;
+        }
+
+        .hero-contact-links a {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            color: var(--accent);
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        .hero-contact-links a:hover {
+            color: #a4ffdb;
+        }
+
+        .hero-avatar {
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-network {
+            display: none;
+        }
+
+        .hero-network line {
+            stroke: #007d60;
+            stroke-width: 0.8;
+            stroke-opacity: 0.7;
+        }
+
+        .hero-network circle {
+            fill: var(--accent);
+        }
+
+        .hero-network .network-node {
+            animation: nodePulse 2.8s ease-in-out infinite;
+        }
+
+        .hero-network .network-ring {
+            fill: none;
+            stroke: #effff9;
+            stroke-width: 1;
+            opacity: 0.95;
+        }
+
+        @keyframes nodePulse {
+
+            0%,
+            100% {
+                opacity: 0.45;
+            }
+
+            50% {
+                opacity: 1;
+            }
+        }
+
+        .avatar-circle {
+            position: relative;
+            width: 130px;
+            height: 130px;
+            border: 2px solid #21483a;
+            box-shadow: 0 0 0 8px rgba(0, 242, 154, 0.04), 0 0 40px rgba(0, 242, 154, 0.12);
+        }
+
+        .avatar-circle::after {
+            content: '';
+            position: absolute;
+            width: 11px;
+            height: 11px;
+            margin: 88px 0 0 90px;
+            border-radius: 50%;
+            background: #0c9f60;
+            border: 4px solid #050807;
+        }
+
+        .availability {
+            display: block;
+            width: fit-content;
+            margin: -8px auto 0;
+            padding: 7px 14px;
+            border: 1px solid #164c37;
+            border-radius: 999px;
+            background: rgba(5, 8, 7, 0.92);
+            color: #b4c9c0;
+            font-size: 0.78em;
+        }
+
+        .availability i {
+            margin-right: 7px;
+            color: #00b86b;
+            font-size: 0.65em;
+        }
+
+        .about-section {
+            max-width: 750px;
+            margin: 0 auto;
+            padding: 72px 24px 20px;
+            text-align: center;
+        }
+
+        .btn-primary,
+        .btn-link {
+            border: 1px solid #087c55;
+            border-radius: 999px;
+            background: transparent;
+            color: var(--accent);
+            padding: 10px 18px;
+        }
+
+        .btn-primary:hover,
+        .btn-link:hover {
+            background: var(--accent-soft);
+            color: var(--accent);
+        }
+
+        .stats-bar,
+        .worked-with {
+            background: transparent;
+            border-top: 1px solid rgba(22, 53, 42, 0.7);
+            border-bottom: 1px solid rgba(22, 53, 42, 0.7);
+        }
+
+        .stat-item .num,
+        .skill-cat h4 i {
+            color: var(--accent);
+        }
+
+        .skills-section,
+        .case-studies,
+        .projects,
+        .testimonials,
+        .recent-work,
+        .contact {
+            max-width: 1050px;
+            margin-left: auto;
+            margin-right: auto;
+            padding-top: 92px;
+            padding-bottom: 92px;
+        }
+
+        h2 {
+            color: var(--accent);
+            font-size: 1.8em;
+            letter-spacing: -0.02em;
+        }
+
+        .section-sub {
+            color: #81958c;
+        }
+
+        .skill-cat,
+        .case-block,
+        .project-card,
+        .quote-card,
+        .work-card,
+        .contact-form,
+        .contact-info {
+            background: rgba(8, 16, 13, 0.8);
+            border: 1px solid #143c2c;
+            border-radius: 12px;
+            box-shadow: 0 18px 44px rgba(0, 0, 0, 0.2);
+        }
+
+        .skill-cat {
+            border-radius: 8px;
+        }
+
+        .skill-cat h4,
+        .project h3,
+        .case-text h3,
+        .work-card h3 {
+            color: #eafff5;
+        }
+
+        .skill-tags span,
+        .tech-stack span {
+            background: var(--accent-soft);
+            border-color: #1a5b42;
+            color: #a4e8c9;
+        }
+
+        .case-visual {
+            background: linear-gradient(135deg, #0b251b, #07100c);
+            border: 1px solid #1a5b42;
+            color: var(--accent);
+        }
+
+        .project-card {
+            overflow: hidden;
+        }
+
+        .tabs {
+            background: #07120e;
+            border-bottom-color: #163d2d;
+        }
+
+        .tab-btn {
+            color: #89a198;
+        }
+
+        .tab-btn.active {
+            color: var(--accent);
+            border-bottom-color: var(--accent);
+        }
+
+        footer {
+            background: transparent;
+            border-top: 1px solid #143c2c;
+            color: #6d857a;
+        }
+
+        @media (max-width: 700px) {
+            .navbar {
+                top: 0;
+                margin-top: 0;
+                padding: 14px 6px 8px;
+            }
+
+            .logo,
+            .nav-links {
+                display: none;
+            }
+
+            .hero {
+                min-height: 560px;
+                padding-top: 80px;
+            }
+
+            .hero-text h1 {
+                font-size: 2.7rem;
+            }
+
+            .hero-network {
+                width: 300px;
+                height: 220px;
+            }
+
+            .skills-section,
+            .case-studies,
+            .projects,
+            .testimonials,
+            .recent-work,
+            .contact {
+                padding-top: 64px;
+                padding-bottom: 64px;
+            }
+        }
     </style>
 </head>
 
 <body>
 
+    <canvas id="networkCanvas" aria-hidden="true"></canvas>
+    <canvas id="cursorCanvas" aria-hidden="true"></canvas>
+
     <nav class="navbar">
         <div class="logo">Sanatan<span>.dev</span></div>
         <ul class="nav-links">
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Systems</a></li>
-            <li><a href="#highlights">Highlights</a></li>
-            <li><a href="#work">Recent Work</a></li>
-            <li><a href="#contact">Contact</a></li>
+            <li><a href="#home" aria-label="Home"><i class="fa-solid fa-house"></i></a></li>
+            <li><a href="#about" aria-label="About"><i class="fa-regular fa-user"></i></a></li>
+            <li><a href="#experience" aria-label="Experience"><i class="fa-solid fa-briefcase"></i></a></li>
+            <li><a href="#projects" aria-label="Projects"><i class="fa-solid fa-code"></i></a></li>
+            <li><a href="#skills" aria-label="Skills"><i class="fa-solid fa-graduation-cap"></i></a></li>
+            <li><a href="#contact" aria-label="Contact"><i class="fa-solid fa-screwdriver-wrench"></i></a></li>
+            <li><a href="https://github.com/Sanatan2356" target="_blank" aria-label="GitHub"><i
+                        class="fa-brands fa-github"></i></a></li>
         </ul>
         <div class="nav-icons">
-            <a href="https://linkedin.com/in/sanatan-sahoo-31374a267" target="_blank"><i
-                    class="fa-brands fa-linkedin"></i></a>
-            <a href="https://github.com/Sanatan2356" target="_blank"><i class="fa-brands fa-github"></i></a>
-            <button class="theme-toggle" id="themeToggle"><i class="fa-solid fa-moon"></i> Dark</button>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme"><i
+                    class="fa-solid fa-moon"></i></button>
         </div>
     </nav>
 
-    <header class="hero">
+    <header class="hero" id="home">
         <div class="hero-text">
             <h1>Sanatan Sahoo</h1>
-            <p>Backend Developer specialising in turning complex business requirements into
-                reliable Python systems — fintech compliance platforms, ERPNext integrations,
-                and automated data pipelines. 3 years of production experience with FastAPI, Django, Flask.</p>
-            <a href="Sanatan_Sahoo_Backend_Developer_Resume.pdf" target="_blank" class="btn-primary">View Resume →</a>
+            <div class="hero-role"><i class="fa-solid fa-briefcase"></i> Python Backend Developer</div>
+            <div class="hero-location"><i class="fa-solid fa-location-dot"></i> Surat, Gujarat</div>
+            <div class="hero-contact-links">
+                <a href="mailto:sahoosanatan2356@gmail.com"><i class="fa-solid fa-envelope"></i> Email</a>
+                <a href="https://linkedin.com/in/sanatan-sahoo-31374a267" target="_blank"><i
+                        class="fa-brands fa-linkedin"></i> LinkedIn</a>
+                <a href="https://github.com/Sanatan2356" target="_blank"><i class="fa-brands fa-github"></i>
+                    GitHub</a>
+                <a href="Sanatan_Sahoo_Backend_Developer_Resume.pdf" target="_blank"><i
+                        class="fa-solid fa-file-pdf"></i> Resume</a>
+            </div>
         </div>
         <div class="hero-avatar">
             <div class="avatar-circle">
                 <img src="professional.png" alt="Professional portrait of Sanatan Sahoo">
             </div>
+            <span class="availability"><i class="fa-solid fa-circle"></i> Open to work</span>
         </div>
     </header>
 
@@ -1331,6 +1786,13 @@
             <div class="lbl">Markets Monitored</div>
         </div>
     </div>
+
+    <section id="about" class="about-section">
+        <h2>About</h2>
+        <p class="section-sub">I am a Python backend developer with 2.5 years of production experience building
+            dependable
+            systems for fintech, ERP, e-commerce data, and automated scraping workflows.</p>
+    </section>
 
     <section id="skills" class="skills-section fade-in">
         <h2>Tech Stack</h2>
@@ -2383,6 +2845,100 @@
             });
         }, { threshold: 0.4 });
         counters.forEach(c => countObserver.observe(c));
+
+        // Draw the reference-style mesh and cursor ring on independent full-screen canvases.
+        const networkCanvas = document.getElementById('networkCanvas');
+        const cursorCanvas = document.getElementById('cursorCanvas');
+        const networkContext = networkCanvas.getContext('2d');
+        const cursorContext = cursorCanvas.getContext('2d');
+        const pointer = { x: -100, y: -100, active: false };
+        let networkPoints = [];
+        let pixelRatio = 1;
+
+        function resizeCanvas() {
+            pixelRatio = Math.min(window.devicePixelRatio || 1, 2);
+            [networkCanvas, cursorCanvas].forEach(canvas => {
+                canvas.width = window.innerWidth * pixelRatio;
+                canvas.height = window.innerHeight * pixelRatio;
+            });
+            networkPoints = Array.from({ length: Math.max(45, Math.floor(window.innerWidth * window.innerHeight / 13000)) }, () => ({
+                x: Math.random() * window.innerWidth,
+                y: Math.random() * window.innerHeight,
+                drift: Math.random() * Math.PI * 2,
+                radius: 1 + Math.random() * 1.2
+            }));
+        }
+
+        function drawNetwork(time) {
+            networkContext.setTransform(pixelRatio, 0, 0, pixelRatio, 0, 0);
+            networkContext.clearRect(0, 0, window.innerWidth, window.innerHeight);
+            if (!pointer.active) return;
+            networkPoints.forEach(point => {
+                const distanceToPointer = Math.hypot(point.x - pointer.x, point.y - pointer.y);
+                if (distanceToPointer > 170) return;
+                networkContext.fillStyle = `rgba(0, 255, 170, ${0.7 * (1 - distanceToPointer / 220)})`;
+                networkContext.beginPath();
+                networkContext.arc(point.x, point.y, point.radius, 0, Math.PI * 2);
+                networkContext.fill();
+            });
+            networkPoints.forEach((point, index) => {
+                for (let next = index + 1; next < networkPoints.length; next++) {
+                    const other = networkPoints[next];
+                    const distance = Math.hypot(point.x - other.x, point.y - other.y);
+                    const nearPointer = Math.min(
+                        Math.hypot(point.x - pointer.x, point.y - pointer.y),
+                        Math.hypot(other.x - pointer.x, other.y - pointer.y)
+                    );
+                    if (distance > 125 || nearPointer > 170) continue;
+                    networkContext.strokeStyle = `rgba(0, 190, 145, ${0.24 * (1 - distance / 125) * (1 - nearPointer / 210)})`;
+                    networkContext.lineWidth = 0.7;
+                    networkContext.beginPath();
+                    networkContext.moveTo(point.x, point.y);
+                    networkContext.lineTo(other.x, other.y);
+                    networkContext.stroke();
+                }
+            });
+        }
+
+        function drawCursor() {
+            cursorContext.setTransform(pixelRatio, 0, 0, pixelRatio, 0, 0);
+            cursorContext.clearRect(0, 0, window.innerWidth, window.innerHeight);
+            if (!pointer.active) return;
+            cursorContext.strokeStyle = 'rgba(245, 255, 250, 0.95)';
+            cursorContext.lineWidth = 1;
+            cursorContext.beginPath();
+            cursorContext.arc(pointer.x, pointer.y, 20, 0, Math.PI * 2);
+            cursorContext.stroke();
+            networkPoints.forEach(point => {
+                const distance = Math.hypot(point.x - pointer.x, point.y - pointer.y);
+                if (distance > 150) return;
+                cursorContext.strokeStyle = `rgba(0, 255, 200, ${0.35 * (1 - distance / 150)})`;
+                cursorContext.beginPath();
+                cursorContext.moveTo(pointer.x, pointer.y);
+                cursorContext.lineTo(point.x, point.y);
+                cursorContext.stroke();
+            });
+        }
+
+        function animateNetwork(time) {
+            drawNetwork(time);
+            drawCursor();
+            requestAnimationFrame(animateNetwork);
+        }
+
+        resizeCanvas();
+        window.addEventListener('resize', resizeCanvas);
+        if (window.matchMedia('(pointer: fine)').matches) {
+            window.addEventListener('pointermove', event => {
+                pointer.x = event.clientX;
+                pointer.y = event.clientY;
+                pointer.active = true;
+            });
+            window.addEventListener('pointerout', event => {
+                if (!event.relatedTarget) pointer.active = false;
+            });
+        }
+        requestAnimationFrame(animateNetwork);
     </script>
 </body>
 
